@@ -18,3 +18,6 @@ This repository archives the **Rubiks Rendering** for **Double R Double Diamond 
 ## Contents
 
 - `assets/Scanned_20261210-0106.jpg` — Original scanned rendering (`1,557,587` bytes).
+
+
+> **Terms of Service:** By using, cloning, or referencing this repository, you agree to [TERMS_OF_SERVICE.md](./TERMS_OF_SERVICE.md).
