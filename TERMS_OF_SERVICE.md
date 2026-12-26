@@ -1,5 +1,7 @@
 # Terms of Service — AJRosingana Repositories
 
+**LICENSE is the binding legal license governing all rights.** See [LICENSE](./LICENSE). These Terms of Service state the author's ethos, reciprocity philosophy, and conduct expectations. They do not grant rights beyond those expressly set out in LICENSE, and they do not authorize commercial use.
+
 *Inspired by the Bastion Troupe documents.*
 
 > *We are supposed to make good on what we're entrusted with, and do good by those we encounter—or tread lightly and avoid those we'd rather not be involved with.*
@@ -9,11 +11,13 @@ By cloning, forking, referencing, compiling, training on, or otherwise interacti
 ---
 
 ## 1. Non-Monetized Use (The Open Door)
-If your use is **not monetized**, you are **encouraged and permitted** to use this work for **good-faith, bona-fide purposes only**—meaning you act with integrity without needing to be compelled to do so.
+If your use is **not monetized**, you are **encouraged and permitted** to use this work for **good-faith, bona-fide personal and educational exploration only**—meaning you act with integrity without needing to be compelled to do so.
 
-- Learn from it, build on it, remix it, and share it.
-- Credit the source honestly.
+- Learn from it, study it, and experiment with it in good faith.
+- Credit the source honestly. Keep copyright notices and attribution to A.J. Rosingana (`AJRosingana`) intact.
 - Do not strip attribution, misrepresent origin, or weaponize good-faith openness.
+
+The legal permission for this personal, educational, non-commercial use is the grant in [LICENSE](./LICENSE).
 
 ---
 
@@ -25,6 +29,8 @@ If your use **is monetized**—directly or indirectly, commercially or through d
 
 Symmetry is the sincerest form of fairness. If you profit from the commons, you fund the competition.
 
+This 15% Tithe is **A.J. Rosingana's commercial-licensing philosophy and starting principle for commercial negotiations**. It is not a grant of commercial rights. **Commercial use requires a separate signed written commercial license agreement** from A.J. Rosingana under [LICENSE](./LICENSE). Without that agreement, commercial use, monetization, SaaS or hosted offerings, commercial derivative products or services, and AI/ML training, fine-tuning, or commercial dataset compilation are prohibited.
+
 ---
 
 ## 3. Ethics, Ethos, & Conduct (No Bureaucracy Required)
@@ -35,6 +41,8 @@ Ethics, ethos, and basic human conduct are **expected by default**—without nee
 - Governance theater
 
 If you require an institutional chaperone to tell you not to be a parasite, you are already in breach of these Terms.
+
+In a perfect world, self-respect and good faith would make IP armor unnecessary. We live in the real world. [LICENSE](./LICENSE) backs this ethos with enforceable rights.
 
 ---
 
@@ -51,3 +59,9 @@ Satire, parody, and humor involving this work or its author are permitted **only
 
 ## 5. Enforcement & Good Faith
 These Terms are self-executing in the court of reputation and reciprocity. Honor them because you have a spine, not because a process server is at your door.
+
+Legal rights, permissions, restrictions, warranty disclaimer, and liability limits are governed by [LICENSE](./LICENSE). If any reading of these Terms conflicts with LICENSE, LICENSE controls.
+
+---
+
+**LICENSE is the binding legal license governing all rights.** See [LICENSE](./LICENSE).
